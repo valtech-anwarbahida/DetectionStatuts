@@ -1,0 +1,6 @@
+@DetectionStatuts.Api_HostAddress = http://localhost:5007
+
+GET {{DetectionStatuts.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

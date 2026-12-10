@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/DetectionStatuts.Core/DetectionStatuts.Core.csproj" />
+  <Project Path="src/DetectionStatuts.Api/DetectionStatuts.Api.csproj" />
+  <Project Path="tools/DetectionStatuts.Prototype/DetectionStatuts.Prototype.csproj" />
+  <Project Path="tests/DetectionStatuts.Tests/DetectionStatuts.Tests.csproj" />
+</Solution>
